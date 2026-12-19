@@ -19,7 +19,8 @@
   "scripts": {
     "lint": "biome ci .",
     "format": "biome format --write .",
-    "package": "vsce package --skip-license --no-dependencies"
+    "package": "vsce package --skip-license --no-dependencies",
+    "test": "vscode-tmgrammar-test 'test/**/*.test.txt'"
   },
   "contributes": {
     "grammars": [

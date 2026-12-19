@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "plain header"
+fix: correct a typo
+# <--- keyword.other.type.conventional-commit
+#  ^ punctuation.separator.conventional-commit
+#    ^^^^^^^^^^^^^^ meta.description.conventional-commit

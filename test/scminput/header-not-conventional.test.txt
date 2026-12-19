@@ -1,0 +1,4 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "non-conventional header stays plain"
+Update stuff
+# <------ - keyword.other.type.conventional-commit
+#       ^^^^^ - meta.description.conventional-commit

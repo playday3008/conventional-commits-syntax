@@ -1,0 +1,4 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "header rules apply to line 1 only"
+Update stuff
+feat: x
+# <---- - keyword.other.type.conventional-commit

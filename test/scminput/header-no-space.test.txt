@@ -1,0 +1,4 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "no space after the colon"
+feat:no space
+# <---- - keyword.other.type.conventional-commit
+#   ^ - punctuation.separator.conventional-commit

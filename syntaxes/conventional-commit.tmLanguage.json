@@ -2,13 +2,36 @@
   "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
   "name": "Conventional Commit",
   "scopeName": "source.conventional-commit",
-  "patterns": [{ "include": "#header" }],
+  "patterns": [
+    {
+      "include": "#header"
+    }
+  ],
   "repository": {
     "header": {
-      "match": "\\A(\\w+)(:)",
+      "match": "\\A([A-Za-z]+)(?:(\\()([^)\\r\\n]+)(\\)))?(!)?(:) (\\S.*)$",
       "captures": {
-        "1": { "name": "keyword.other.type.conventional-commit" },
-        "2": { "name": "punctuation.separator.conventional-commit" }
+        "1": {
+          "name": "keyword.other.type.conventional-commit"
+        },
+        "2": {
+          "name": "punctuation.definition.scope.begin.conventional-commit"
+        },
+        "3": {
+          "name": "entity.name.type.scope.conventional-commit"
+        },
+        "4": {
+          "name": "punctuation.definition.scope.end.conventional-commit"
+        },
+        "5": {
+          "name": "keyword.control.breaking.conventional-commit"
+        },
+        "6": {
+          "name": "punctuation.separator.conventional-commit"
+        },
+        "7": {
+          "name": "meta.description.conventional-commit"
+        }
       }
     }
   }

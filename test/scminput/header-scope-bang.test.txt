@@ -1,0 +1,9 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "header with scope and bang"
+feat(parser)!: add a thing
+# <---- keyword.other.type.conventional-commit
+#   ^ punctuation.definition.scope.begin.conventional-commit
+#    ^^^^^^ entity.name.type.scope.conventional-commit
+#          ^ punctuation.definition.scope.end.conventional-commit
+#           ^ keyword.control.breaking.conventional-commit
+#            ^ punctuation.separator.conventional-commit
+#              ^^^^^^^^^^^ meta.description.conventional-commit

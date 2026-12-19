@@ -1,0 +1,8 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "header with scope"
+docs(readme): add install steps
+# <---- keyword.other.type.conventional-commit
+#   ^ punctuation.definition.scope.begin.conventional-commit
+#    ^^^^^^ entity.name.type.scope.conventional-commit
+#          ^ punctuation.definition.scope.end.conventional-commit
+#           ^ punctuation.separator.conventional-commit
+#             ^^^^^^^^^^^^^^^^^ meta.description.conventional-commit

@@ -1,0 +1,4 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "empty scope"
+feat(): x
+# <---- - keyword.other.type.conventional-commit
+#   ^^ - entity.name.type.scope.conventional-commit

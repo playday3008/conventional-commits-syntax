@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "colon inside the description"
+fix: handle a: b pairs
+# <--- keyword.other.type.conventional-commit
+#  ^ punctuation.separator.conventional-commit
+#            ^ meta.description.conventional-commit - punctuation.separator.conventional-commit
