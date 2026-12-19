@@ -2,4 +2,4 @@
 feat: x
 
 -Refs: 1
-# <----- - variable.other.footer-token.conventional-commit
+# <----- - entity.name.tag.footer-token.conventional-commit

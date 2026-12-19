@@ -1,4 +1,4 @@
 # SYNTAX TEST "text.scminput.conventional-commit" "trailer-shaped line before any blank line stays plain"
 feat: x
 Refs: 1
-# <---- - variable.other.footer-token.conventional-commit
+# <---- - entity.name.tag.footer-token.conventional-commit

@@ -2,6 +2,6 @@
 fix: y
 
 Refs: #123
-# <---- variable.other.footer-token.conventional-commit
+# <---- entity.name.tag.footer-token.conventional-commit
 #   ^ punctuation.separator.footer.conventional-commit
 #     ^^^^ meta.footer-value.conventional-commit

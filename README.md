@@ -51,7 +51,7 @@ Every part has its own scope, so you can colour it in `settings.json`:
     { "scope": "keyword.other.type.conventional-commit", "settings": { "foreground": "#569cd6" } },
     { "scope": "entity.name.type.scope.conventional-commit", "settings": { "foreground": "#4ec9b0" } },
     { "scope": "keyword.control.breaking.conventional-commit", "settings": { "foreground": "#f44747", "fontStyle": "bold" } },
-    { "scope": "variable.other.footer-token.conventional-commit", "settings": { "foreground": "#9cdcfe" } }
+    { "scope": "entity.name.tag.footer-token.conventional-commit", "settings": { "foreground": "#c586c0" } }
   ]
 }
 ```
@@ -64,7 +64,7 @@ Every part has its own scope, so you can colour it in `settings.json`:
 | `!`                     | `keyword.control.breaking.conventional-commit`                                                                    |
 | `:` after the header    | `punctuation.separator.conventional-commit`                                                                       |
 | description             | `meta.description.conventional-commit`                                                                            |
-| footer token            | `variable.other.footer-token.conventional-commit`                                                                 |
+| footer token            | `entity.name.tag.footer-token.conventional-commit`                                                                |
 | footer `:` / ` #`       | `punctuation.separator.footer.conventional-commit`                                                                |
 | footer value            | `meta.footer-value.conventional-commit`                                                                           |
 | `BREAKING CHANGE` token | `keyword.control.breaking.conventional-commit`                                                                    |

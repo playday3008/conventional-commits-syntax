@@ -2,4 +2,4 @@
 feat: x
 
 Note: this is prose
-# <---- variable.other.footer-token.conventional-commit
+# <---- entity.name.tag.footer-token.conventional-commit

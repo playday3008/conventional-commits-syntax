@@ -3,5 +3,5 @@ feat: x
 
 body
 # Refs: 123
-# <------ - variable.other.footer-token.conventional-commit
+# <------ - entity.name.tag.footer-token.conventional-commit
 # <------ comment.line.number-sign.git-commit

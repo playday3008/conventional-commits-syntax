@@ -10,6 +10,6 @@ diff --git a/f b/f
 +++ b/f
 @@ -1 +1 @@
 -Refs: 1
-# ^^^^ - variable.other.footer-token.conventional-commit
+# ^^^^ - entity.name.tag.footer-token.conventional-commit
 +feat: x
 # ^^^^ - keyword.other.type.conventional-commit

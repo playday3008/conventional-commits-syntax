@@ -1,5 +1,5 @@
 # SYNTAX TEST "text.git-commit" "a leading blank line does not turn the next line into a footer"
 
 feat: x
-# <---- - variable.other.footer-token.conventional-commit
+# <---- - entity.name.tag.footer-token.conventional-commit
 # Please enter the commit message for your changes.

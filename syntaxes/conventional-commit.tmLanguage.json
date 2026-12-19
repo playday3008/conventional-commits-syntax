@@ -68,7 +68,7 @@
           "match": "^(\\w[\\w-]*)(:) (\\S.*)$",
           "captures": {
             "1": {
-              "name": "variable.other.footer-token.conventional-commit"
+              "name": "entity.name.tag.footer-token.conventional-commit"
             },
             "2": {
               "name": "punctuation.separator.footer.conventional-commit"
@@ -82,7 +82,7 @@
           "match": "^(\\w[\\w-]*)( #)(\\S.*)$",
           "captures": {
             "1": {
-              "name": "variable.other.footer-token.conventional-commit"
+              "name": "entity.name.tag.footer-token.conventional-commit"
             },
             "2": {
               "name": "punctuation.separator.footer.conventional-commit"

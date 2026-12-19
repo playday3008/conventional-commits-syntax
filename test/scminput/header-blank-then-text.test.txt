@@ -2,5 +2,5 @@
 feat: x
 
 plain text
-# <---------- - variable.other.footer-token.conventional-commit
+# <---------- - entity.name.tag.footer-token.conventional-commit
 # <---------- - meta.footer-value.conventional-commit
