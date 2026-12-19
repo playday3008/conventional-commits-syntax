@@ -2,7 +2,7 @@
   "name": "conventional-commits-syntax",
   "displayName": "Conventional Commits Syntax",
   "description": "Highlights Conventional Commits messages in the Source Control input box and COMMIT_EDITMSG.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "playday3008",
   "private": true,
   "repository": {

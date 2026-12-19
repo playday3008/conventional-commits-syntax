@@ -30,7 +30,7 @@ The description, the body and footer values stay plain. Colours come from your t
 Download the `.vsix` from the latest release, then:
 
 ```sh
-code --install-extension conventional-commits-syntax-0.1.0.vsix
+code --install-extension conventional-commits-syntax-0.1.1.vsix
 ```
 
 To build it yourself:
@@ -38,7 +38,7 @@ To build it yourself:
 ```sh
 pnpm install
 pnpm package
-code --install-extension conventional-commits-syntax-0.1.0.vsix
+code --install-extension conventional-commits-syntax-0.1.1.vsix
 ```
 
 ## Custom colours
