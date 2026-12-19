@@ -5,6 +5,9 @@
   "patterns": [
     {
       "include": "#header"
+    },
+    {
+      "include": "#trailers"
     }
   ],
   "repository": {
@@ -33,6 +36,62 @@
           "name": "meta.description.conventional-commit"
         }
       }
+    },
+    "trailers": {
+      "comment": "Everything after the first blank line; trailers can only appear there.",
+      "begin": "^\\s*$",
+      "end": "(?!)",
+      "patterns": [
+        {
+          "include": "#footer"
+        }
+      ]
+    },
+    "footer": {
+      "patterns": [
+        {
+          "match": "^(BREAKING[ -]CHANGE)(:) (\\S.*)$",
+          "captures": {
+            "1": {
+              "name": "keyword.control.breaking.conventional-commit"
+            },
+            "2": {
+              "name": "punctuation.separator.footer.conventional-commit"
+            },
+            "3": {
+              "name": "meta.footer-value.conventional-commit"
+            }
+          }
+        },
+        {
+          "match": "^([\\w-]+)(:) (\\S.*)$",
+          "captures": {
+            "1": {
+              "name": "variable.other.footer-token.conventional-commit"
+            },
+            "2": {
+              "name": "punctuation.separator.footer.conventional-commit"
+            },
+            "3": {
+              "name": "meta.footer-value.conventional-commit"
+            }
+          }
+        },
+        {
+          "match": "^([\\w-]+)( #)(\\S.*)$",
+          "captures": {
+            "1": {
+              "name": "variable.other.footer-token.conventional-commit"
+            },
+            "2": {
+              "name": "punctuation.separator.footer.conventional-commit"
+            },
+            "3": {
+              "name": "meta.footer-value.conventional-commit"
+            }
+          }
+        }
+      ]
     }
   }
 }

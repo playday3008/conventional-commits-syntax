@@ -1,0 +1,6 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "plain body text after the blank line"
+feat: x
+
+plain text
+# <---------- - variable.other.footer-token.conventional-commit
+# <---------- - meta.footer-value.conventional-commit

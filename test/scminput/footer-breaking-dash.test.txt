@@ -1,0 +1,7 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "BREAKING-CHANGE footer"
+feat: x
+
+BREAKING-CHANGE: drops x
+# <--------------- keyword.control.breaking.conventional-commit
+#              ^ punctuation.separator.footer.conventional-commit
+#                ^^^^^^^ meta.footer-value.conventional-commit

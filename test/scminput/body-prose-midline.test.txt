@@ -1,0 +1,6 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "prose with a colon mid-line stays plain"
+feat: x
+
+See the docs: here
+# <------------------ - variable.other.footer-token.conventional-commit
+#            ^ - punctuation.separator.footer.conventional-commit

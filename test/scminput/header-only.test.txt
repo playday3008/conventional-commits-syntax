@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "header and nothing else"
+feat(core): x
+# <---- keyword.other.type.conventional-commit
+#    ^^^^ entity.name.type.scope.conventional-commit
+#           ^ meta.description.conventional-commit

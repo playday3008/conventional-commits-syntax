@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "prose starting with Word: is trailer-shaped (accepted limitation)"
+feat: x
+
+Note: this is prose
+# <---- variable.other.footer-token.conventional-commit

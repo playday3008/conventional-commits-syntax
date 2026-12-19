@@ -1,0 +1,7 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "Token: value footer"
+feat: x
+
+Reviewed-by: Jane Doe
+# <----------- variable.other.footer-token.conventional-commit
+#          ^ punctuation.separator.footer.conventional-commit
+#            ^^^^^^^^ meta.footer-value.conventional-commit
