@@ -21,7 +21,7 @@ BREAKING CHANGE: the old scope syntax is gone
 
 - Header, first line only: the type (`feat`), the scope (`parser`) and its parentheses, the breaking `!`, and the `:` separator. A first line that does not match `type(scope)!: description` is left uncoloured.
 - Footers, after the first blank line: the token (`Refs`, `Reviewed-by`) and its `:` or ` #` separator.
-- `BREAKING CHANGE` and `BREAKING-CHANGE` footer tokens get the same colour as the `!`.
+- The breaking `!` uses a `constant.character` scope, which the Dark 2026 and Light 2026 themes show in red. `BREAKING CHANGE` and `BREAKING-CHANGE` footer tokens are coloured like keywords.
 
 The description, the body and footer values stay plain. Colours come from your theme. In a `COMMIT_EDITMSG` tab, VS Code's own highlighting (comments, the diff from `git commit -v`, and the markers past 50 and 72 characters on the subject line) still works. The one exception: when the type and scope alone run past column 50, the characters of the type and scope beyond it are not marked; the description still is.
 
@@ -61,7 +61,7 @@ Every part has its own scope, so you can colour it in `settings.json`:
 | type                    | `keyword.other.type.conventional-commit`                                                                          |
 | `(` / `)`               | `punctuation.definition.scope.begin.conventional-commit` / `punctuation.definition.scope.end.conventional-commit` |
 | scope                   | `entity.name.type.scope.conventional-commit`                                                                      |
-| `!`                     | `keyword.control.breaking.conventional-commit`                                                                    |
+| `!`                     | `constant.character.breaking.conventional-commit`                                                                 |
 | `:` after the header    | `punctuation.separator.conventional-commit`                                                                       |
 | description             | `meta.description.conventional-commit`                                                                            |
 | footer token            | `entity.name.tag.footer-token.conventional-commit`                                                                |

@@ -1,6 +1,6 @@
 # SYNTAX TEST "text.scminput.conventional-commit" "header with bang"
 refactor!: drop node 18
 # <-------- keyword.other.type.conventional-commit
-#       ^ keyword.control.breaking.conventional-commit
+#       ^ constant.character.breaking.conventional-commit
 #        ^ punctuation.separator.conventional-commit
 #          ^^^^^^^^^^^^ meta.description.conventional-commit

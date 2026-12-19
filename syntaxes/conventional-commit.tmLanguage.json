@@ -28,7 +28,7 @@
           "name": "punctuation.definition.scope.end.conventional-commit"
         },
         "5": {
-          "name": "keyword.control.breaking.conventional-commit"
+          "name": "constant.character.breaking.conventional-commit"
         },
         "6": {
           "name": "punctuation.separator.conventional-commit"

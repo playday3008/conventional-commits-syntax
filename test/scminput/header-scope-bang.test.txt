@@ -4,6 +4,6 @@ feat(parser)!: add a thing
 #   ^ punctuation.definition.scope.begin.conventional-commit
 #    ^^^^^^ entity.name.type.scope.conventional-commit
 #          ^ punctuation.definition.scope.end.conventional-commit
-#           ^ keyword.control.breaking.conventional-commit
+#           ^ constant.character.breaking.conventional-commit
 #            ^ punctuation.separator.conventional-commit
 #              ^^^^^^^^^^^ meta.description.conventional-commit
