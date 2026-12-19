@@ -15,7 +15,7 @@
     "trailers": {
       "comment": "Like the core trailers region, but ends where git's comment lines start.",
       "name": "meta.trailers.conventional-commit",
-      "begin": "^\\s*$",
+      "begin": "(?!\\A)^\\s*$",
       "end": "^(?=#)",
       "patterns": [
         {

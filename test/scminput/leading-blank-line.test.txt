@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "a leading blank line does not turn the next line into a footer"
+
+feat: x
+# <---- - variable.other.footer-token.conventional-commit
+#     ^ - meta.footer-value.conventional-commit

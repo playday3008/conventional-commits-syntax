@@ -39,7 +39,7 @@
     },
     "trailers": {
       "comment": "Everything after the first blank line; trailers can only appear there.",
-      "begin": "^\\s*$",
+      "begin": "(?!\\A)^\\s*$",
       "end": "(?!)",
       "patterns": [
         {

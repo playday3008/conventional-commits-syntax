@@ -23,7 +23,7 @@ BREAKING CHANGE: the old scope syntax is gone
 - Footers, after the first blank line: the token (`Refs`, `Reviewed-by`) and its `:` or ` #` separator.
 - `BREAKING CHANGE` and `BREAKING-CHANGE` footer tokens get the same colour as the `!`.
 
-The description, the body and footer values stay plain. Colours come from your theme. In a `COMMIT_EDITMSG` tab, VS Code's own highlighting (comments, the diff from `git commit -v`, and the markers past 50 and 72 characters on the subject line) still works.
+The description, the body and footer values stay plain. Colours come from your theme. In a `COMMIT_EDITMSG` tab, VS Code's own highlighting (comments, the diff from `git commit -v`, and the markers past 50 and 72 characters on the subject line) still works. The one exception: when the type and scope alone run past column 50, the characters of the type and scope beyond it are not marked; the description still is.
 
 ## Install
 

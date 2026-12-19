@@ -15,6 +15,18 @@
           "name": "invalid.illegal.line-too-long.git-commit"
         }
       }
+    },
+    {
+      "comment": "Same markers when the description itself starts past column 50 (very long scope).",
+      "match": "\\G(?<=^.{51,})(?=.)((?:.(?<=^.{1,72}))*(.*))$",
+      "captures": {
+        "1": {
+          "name": "invalid.deprecated.line-too-long.git-commit"
+        },
+        "2": {
+          "name": "invalid.illegal.line-too-long.git-commit"
+        }
+      }
     }
   ]
 }

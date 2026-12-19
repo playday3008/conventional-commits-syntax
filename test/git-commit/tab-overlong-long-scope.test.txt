@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.git-commit" "description starting past column 50 still gets the length markers"
+feat(ssssssssssssssssssssssssssssssssssssssssssssss)!: dddddddddddddddddeeeeeeeeeeeeeeeeeeeeeeeee
+#                                                      ^^^^^^^^^^^^^^^^^ invalid.deprecated.line-too-long.git-commit
+#                                                      ^^^^^^^^^^^^^^^^^ - invalid.illegal.line-too-long.git-commit
+#                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.illegal.line-too-long.git-commit
