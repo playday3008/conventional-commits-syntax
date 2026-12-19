@@ -1,0 +1,7 @@
+# SYNTAX TEST "text.git-commit" "trailer-shaped comment line keeps only built-in scopes"
+feat: x
+
+body
+# Refs: 123
+# <------ - variable.other.footer-token.conventional-commit
+# <------ comment.line.number-sign.git-commit

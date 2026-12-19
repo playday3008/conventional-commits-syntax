@@ -20,7 +20,7 @@
     "lint": "biome ci .",
     "format": "biome format --write .",
     "package": "vsce package --skip-license --no-dependencies",
-    "test": "vscode-tmgrammar-test 'test/**/*.test.txt'"
+    "test": "vscode-tmgrammar-test -g test/fixtures/git-commit.tmLanguage.json -g test/fixtures/diff.tmLanguage.json 'test/**/*.test.txt'"
   },
   "contributes": {
     "grammars": [
@@ -32,6 +32,20 @@
         "language": "scminput",
         "scopeName": "text.scminput.conventional-commit",
         "path": "./syntaxes/scminput.tmLanguage.json"
+      },
+      {
+        "scopeName": "text.git-commit.conventional-commit.injection",
+        "path": "./syntaxes/git-commit.injection.tmLanguage.json",
+        "injectTo": [
+          "text.git-commit"
+        ]
+      },
+      {
+        "scopeName": "text.git-commit.conventional-commit.subject-length.injection",
+        "path": "./syntaxes/git-commit-subject.injection.tmLanguage.json",
+        "injectTo": [
+          "text.git-commit"
+        ]
       }
     ]
   },

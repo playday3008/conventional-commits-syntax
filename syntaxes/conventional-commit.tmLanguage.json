@@ -12,8 +12,9 @@
   ],
   "repository": {
     "header": {
-      "match": "\\A([A-Za-z]+)(?:(\\()([^)\\r\\n]+)(\\)))?(!)?(:) (\\S.*)$",
-      "captures": {
+      "name": "meta.header.conventional-commit",
+      "begin": "\\A([A-Za-z]+)(?:(\\()([^)\\r\\n]+)(\\)))?(!)?(:) (?=\\S)",
+      "beginCaptures": {
         "1": {
           "name": "keyword.other.type.conventional-commit"
         },
@@ -31,11 +32,10 @@
         },
         "6": {
           "name": "punctuation.separator.conventional-commit"
-        },
-        "7": {
-          "name": "meta.description.conventional-commit"
         }
-      }
+      },
+      "end": "$",
+      "contentName": "meta.description.conventional-commit"
     },
     "trailers": {
       "comment": "Everything after the first blank line; trailers can only appear there.",
@@ -45,7 +45,8 @@
         {
           "include": "#footer"
         }
-      ]
+      ],
+      "name": "meta.trailers.conventional-commit"
     },
     "footer": {
       "patterns": [
@@ -64,7 +65,7 @@
           }
         },
         {
-          "match": "^([\\w-]+)(:) (\\S.*)$",
+          "match": "^(\\w[\\w-]*)(:) (\\S.*)$",
           "captures": {
             "1": {
               "name": "variable.other.footer-token.conventional-commit"
@@ -78,7 +79,7 @@
           }
         },
         {
-          "match": "^([\\w-]+)( #)(\\S.*)$",
+          "match": "^(\\w[\\w-]*)( #)(\\S.*)$",
           "captures": {
             "1": {
               "name": "variable.other.footer-token.conventional-commit"

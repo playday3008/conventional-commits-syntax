@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Conventional Commit (COMMIT_EDITMSG injection)",
+  "scopeName": "text.git-commit.conventional-commit.injection",
+  "injectionSelector": "L:meta.scope.message.git-commit - meta.header.conventional-commit - meta.trailers.conventional-commit",
+  "patterns": [
+    {
+      "include": "source.conventional-commit#header"
+    },
+    {
+      "include": "#trailers"
+    }
+  ],
+  "repository": {
+    "trailers": {
+      "comment": "Like the core trailers region, but ends where git's comment lines start.",
+      "name": "meta.trailers.conventional-commit",
+      "begin": "^\\s*$",
+      "end": "^(?=#)",
+      "patterns": [
+        {
+          "include": "source.conventional-commit#footer"
+        }
+      ]
+    }
+  }
+}

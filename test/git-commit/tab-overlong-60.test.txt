@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.git-commit" "60-char conventional subject keeps the 50-column marker"
+feat: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbb
+# <---- keyword.other.type.conventional-commit
+#     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ - invalid.deprecated.line-too-long.git-commit
+#                                                 ^^^^^^^^^^ invalid.deprecated.line-too-long.git-commit

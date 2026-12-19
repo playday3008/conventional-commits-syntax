@@ -1,0 +1,6 @@
+# SYNTAX TEST "text.git-commit" "80-char conventional subject keeps both markers"
+feat: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbcccccccc
+# <---- keyword.other.type.conventional-commit
+#                                                 ^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.line-too-long.git-commit
+#                                                 ^^^^^^^^^^^^^^^^^^^^^^ - invalid.illegal.line-too-long.git-commit
+#                                                                       ^^^^^^^^ invalid.illegal.line-too-long.git-commit

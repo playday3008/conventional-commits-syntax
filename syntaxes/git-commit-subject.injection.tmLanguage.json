@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Conventional Commit (COMMIT_EDITMSG subject length)",
+  "scopeName": "text.git-commit.conventional-commit.subject-length.injection",
+  "injectionSelector": "L:text.git-commit meta.description.conventional-commit",
+  "patterns": [
+    {
+      "comment": "Rebuilds the built-in subject length markers that the header rule displaces: > 50 deprecated, > 72 illegal.",
+      "match": "(?<=^.{50})(?=.)(.{0,22}(.*))$",
+      "captures": {
+        "1": {
+          "name": "invalid.deprecated.line-too-long.git-commit"
+        },
+        "2": {
+          "name": "invalid.illegal.line-too-long.git-commit"
+        }
+      }
+    }
+  ]
+}

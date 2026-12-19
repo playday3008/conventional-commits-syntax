@@ -1,0 +1,10 @@
+# SYNTAX TEST "text.git-commit" "header in the tab"
+feat(ui)!: add x
+# <---- keyword.other.type.conventional-commit
+#   ^ punctuation.definition.scope.begin.conventional-commit
+#    ^^ entity.name.type.scope.conventional-commit
+#      ^ punctuation.definition.scope.end.conventional-commit
+#       ^ keyword.control.breaking.conventional-commit
+#        ^ punctuation.separator.conventional-commit
+#          ^^^^^ meta.description.conventional-commit
+# Please enter the commit message for your changes.

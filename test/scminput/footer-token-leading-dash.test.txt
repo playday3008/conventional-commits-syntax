@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.scminput.conventional-commit" "a token cannot start with a dash (diff removal lines)"
+feat: x
+
+-Refs: 1
+# <----- - variable.other.footer-token.conventional-commit

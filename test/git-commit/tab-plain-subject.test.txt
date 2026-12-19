@@ -1,0 +1,5 @@
+# SYNTAX TEST "text.git-commit" "non-conventional subject keeps built-in behaviour"
+Update stuff xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# <------ - keyword.other.type.conventional-commit
+# <------ meta.scope.subject.git-commit
+#                                                 ^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.line-too-long.git-commit

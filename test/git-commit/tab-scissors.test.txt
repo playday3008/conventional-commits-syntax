@@ -1,0 +1,15 @@
+# SYNTAX TEST "text.git-commit" "diff below the scissors keeps built-in scopes"
+feat: x
+
+# ------------------------ >8 ------------------------
+# <------ comment.line.number-sign.git-commit
+diff --git a/f b/f
+# <---- meta.embedded.diff.git-commit
+# <---- - keyword.other.type.conventional-commit
+--- a/f
++++ b/f
+@@ -1 +1 @@
+-Refs: 1
+# ^^^^ - variable.other.footer-token.conventional-commit
++feat: x
+# ^^^^ - keyword.other.type.conventional-commit
