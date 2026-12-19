@@ -1,0 +1,42 @@
+{
+  "name": "conventional-commits-syntax",
+  "displayName": "Conventional Commits Syntax",
+  "description": "Highlights Conventional Commits messages in the Source Control input box and COMMIT_EDITMSG.",
+  "version": "0.1.0",
+  "publisher": "playday3008",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/playday3008/conventional-commits-syntax.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "lint": "biome ci .",
+    "format": "biome format --write .",
+    "package": "vsce package --skip-license --no-dependencies"
+  },
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "source.conventional-commit",
+        "path": "./syntaxes/conventional-commit.tmLanguage.json"
+      },
+      {
+        "language": "scminput",
+        "scopeName": "text.scminput.conventional-commit",
+        "path": "./syntaxes/scminput.tmLanguage.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@vscode/vsce": "4.1.1",
+    "vscode-tmgrammar-test": "0.1.3"
+  }
+}

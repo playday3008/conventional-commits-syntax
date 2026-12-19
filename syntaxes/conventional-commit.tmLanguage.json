@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Conventional Commit",
+  "scopeName": "source.conventional-commit",
+  "patterns": [{ "include": "#header" }],
+  "repository": {
+    "header": {
+      "match": "\\A(\\w+)(:)",
+      "captures": {
+        "1": { "name": "keyword.other.type.conventional-commit" },
+        "2": { "name": "punctuation.separator.conventional-commit" }
+      }
+    }
+  }
+}

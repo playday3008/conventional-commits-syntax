@@ -1,0 +1,6 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Conventional Commit (Source Control input)",
+  "scopeName": "text.scminput.conventional-commit",
+  "patterns": [{ "include": "source.conventional-commit" }]
+}
